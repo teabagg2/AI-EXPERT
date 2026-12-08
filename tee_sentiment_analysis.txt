@@ -1,0 +1,8 @@
+
+========== FINAL MISSION REPORT ==========
+Agent Name: tee
+Total Messages Analyzed: 6
+Positive Messages: 3
+Negative Messages: 2
+Neutral Messages: 1
+==========================================

@@ -3,10 +3,10 @@ import cv2
 
 # Look for the image in the same folder as this script
 folder = os.path.dirname(os.path.abspath(__file__))
-image = cv2.imread(os.path.join(folder, "input_image.jpg"))
+image = cv2.imread(os.path.join(folder, "example.jpg"))
 
 if image is None:
-    print("Error: 'input_image.jpg' was not found or could not be opened.")
+    print("Error: 'example.jpg' was not found or could not be opened.")
     raise SystemExit
 
 print("Image loaded successfully", image.shape)
@@ -19,7 +19,7 @@ sizes = {
 
 for label, size in sizes.items():
     resized = cv2.resize(image, size)
-    filename = f"input_image_{label}.jpg"
+    filename = f"example_{label}.jpg"
 
     if cv2.imwrite(os.path.join(folder, filename), resized):
         print(f"Saved {filename} ({size[0]}x{size[1]})")
